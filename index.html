@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manju Suthar | Business Analyst Portfolio</title>
+<meta name="description" content="Manju Suthar, Business Analyst fresher from Nashik. Requirements (BRD, FRD, UAT), SQL, Python, Power BI and Tableau case studies.">
+<meta property="og:title" content="Manju Suthar | Business Analyst Portfolio">
+<meta property="og:description" content="Four case studies: SaaS profitability, IT service desk analytics, a requirements package and open-source backlog health.">
+<meta property="og:image" content="manju-suthar.jpg">
+<link rel="icon" href="manju-suthar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f4; --surface:#ffffff; --ink:#1b2430; --muted:#5b6675; --line:#e7e2d9;
+  --accent:#0f5c63; --accent-ink:#ffffff; --accent-soft:#e2f0f0; --warm:#b4532a; --warm-soft:#fbeadf;
+  --shadow:0 1px 2px rgba(27,36,48,.06),0 8px 24px rgba(27,36,48,.06);
+  --radius:16px;
+  --display:'Fraunces',Georgia,'Times New Roman',serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h1,h2,h3{font-family:var(--display);line-height:1.2;margin:0}
+h2{font-size:clamp(1.7rem,3.2vw,2.2rem);margin-bottom:8px}
+.lede{color:var(--muted);margin:0 0 36px;max-width:62ch}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:20;background:rgba(250,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--display);font-weight:700;color:var(--ink);text-decoration:none;font-size:1.1rem}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500}
+.nav ul a:hover{color:var(--accent)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:inherit;color:var(--ink);cursor:pointer}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:10px}
+.role{font-size:1.1rem;color:var(--accent);font-weight:600;margin:0 0 18px}
+.hero-tags{margin:0 0 20px !important}.hero-tags li{font-size:.92rem;padding:6px 14px}
+.hero p.pitch{font-size:1.1rem;color:var(--muted);max-width:56ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{background:#0b4a50;border-color:#0b4a50}
+.btn.ghost{color:var(--accent);background:transparent}
+.btn.ghost:hover{background:var(--accent-soft)}
+.contact-row{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.93rem;color:var(--muted)}
+.contact-row a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.contact-row a:hover{color:var(--accent);border-color:var(--accent)}
+.photo{position:relative;justify-self:center;width:min(100%,340px)}
+.photo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+.photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:28px;background:var(--accent-soft);z-index:-1}
+
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.fact b{display:block;font-family:var(--display);font-size:1.6rem;color:var(--accent)}
+.fact span{font-size:.88rem;color:var(--muted)}
+
+/* about */
+.about p{max-width:70ch;font-size:1.05rem;margin:0 0 14px}
+
+/* projects */
+.project{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:32px;margin-bottom:34px}
+.p-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-bottom:6px}
+.p-num{font-family:var(--display);font-size:.95rem;color:var(--warm);font-weight:700}
+.project h3{font-size:clamp(1.35rem,2.6vw,1.75rem)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.badge{font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.badge.warn{background:var(--warm-soft);color:var(--warm)}
+.question{font-size:1.05rem;margin:0 0 6px;font-weight:500}
+.data-line{font-size:.9rem;color:var(--muted);margin:0 0 22px}
+.cols{display:grid;grid-template-columns:1.15fr .85fr;gap:30px}
+.project h4{margin:0 0 10px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-family:var(--body);font-weight:600}
+.project ul{margin:0;padding-left:20px}
+.project li{margin-bottom:8px}
+.project li::marker{color:var(--accent)}
+.caveat{font-size:.88rem;color:var(--muted);background:var(--bg);border-left:3px solid var(--warm);padding:10px 14px;border-radius:0 10px 10px 0;margin:18px 0 0}
+.project ul.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.project ul.chips li{margin:0;font-size:.8rem;border:1px solid var(--line);border-radius:8px;padding:3px 9px;background:var(--bg)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-top:24px}
+.shots button{padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg);cursor:zoom-in;position:relative}
+.shots img{width:100%;height:112px;object-fit:cover;object-position:top left;transition:transform .25s}
+.shots button:hover img{transform:scale(1.04)}
+.shots span{display:block;font-size:.72rem;color:var(--muted);padding:5px 8px;text-align:left;line-height:1.3;background:var(--surface);border-top:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links .btn{padding:9px 18px;font-size:.88rem}
+
+/* timeline */
+.timeline{display:grid;gap:18px}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
+.job-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-bottom:8px}
+.job h3{font-size:1.2rem}
+.job .when{color:var(--muted);font-size:.9rem;font-weight:500}
+.job .org{color:var(--accent);font-weight:600;margin:0 0 10px;font-size:.95rem}
+.job ul{margin:0;padding-left:20px}
+.job li{margin-bottom:6px}
+
+/* skills */
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.skill-box h3{font-size:1.05rem;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{font-size:.85rem;background:var(--accent-soft);color:var(--accent);padding:4px 11px;border-radius:999px;font-weight:500}
+
+/* education */
+.edu{display:grid;gap:14px}
+.edu-row{display:grid;grid-template-columns:90px 1fr auto;gap:8px 20px;align-items:baseline;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 24px}
+.edu-row .yr{font-family:var(--display);font-weight:700;color:var(--warm)}
+.edu-row b{display:block}
+.edu-row small{color:var(--muted)}
+.edu-row .score{font-weight:600;color:var(--accent);white-space:nowrap}
+
+.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.certs li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.certs b{display:block;font-size:.97rem}
+.certs small{color:var(--muted)}
+
+/* contact */
+.contact{background:var(--ink);color:#fff;border-radius:28px;padding:48px 40px;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#c9d1db;max-width:52ch;margin:0 auto 26px}
+.contact .btn.primary{background:#fff;color:var(--ink);border-color:#fff}
+.contact .btn.ghost{color:#fff;border-color:#fff}
+.contact .btn.ghost:hover{background:rgba(255,255,255,.12)}
+footer{padding:34px 0 50px;text-align:center;color:var(--muted);font-size:.85rem}
+
+/* lightbox */
+dialog#lb{border:0;border-radius:14px;padding:0;max-width:min(1100px,94vw);width:100%;background:var(--surface);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog#lb::backdrop{background:rgba(10,15,22,.75)}
+#lb img{width:100%;max-height:78vh;object-fit:contain;background:#fff}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;font-size:.9rem}
+#lb button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 14px;font:inherit;cursor:pointer}
+
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:860px){
+  section{padding:52px 0}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .photo{order:-1;width:min(70%,260px);justify-self:start}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .cols{grid-template-columns:1fr}
+  .skill-grid{grid-template-columns:1fr}
+  .certs{grid-template-columns:1fr}
+  .project{padding:22px 18px}
+  .edu-row{grid-template-columns:1fr;gap:2px}
+  .contact{padding:36px 22px}
+  .menu-btn{display:block}
+  .nav ul{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 20px 12px}
+  .nav ul.open{display:flex}
+  .nav ul li a{display:block;padding:10px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Manju Suthar</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Business Analyst · Fresher · Nashik, Maharashtra</div>
+        <h1>Manju Suthar</h1>
+        <p class="role">Business Analyst skills</p>
+        <ul class="tags hero-tags"><li>Requirements (BRD, FRD, UAT)</li><li>SQL</li><li>Power BI</li><li>Excel</li><li>Tableau</li><li>Python</li><li>Jira</li></ul>
+        <p class="pitch">I turn unclear business requests into requirements a team can build from, then check them with SQL and dashboards. Below are four case studies you can open and check yourself on GitHub.</p>
+        <div class="btns">
+          <a class="btn primary" href="#projects">See my 4 projects</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+        <div class="contact-row">
+          <a href="mailto:manjusuthar8767@gmail.com">manjusuthar8767@gmail.com</a>
+          <a href="tel:+918788283068">+91 87882 83068</a>
+          <a href="https://www.linkedin.com/in/manju-suthar" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/suthar-manju" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="manju-suthar.jpg" alt="Portrait of Manju Suthar in a black blazer" width="640" height="640">
+      </div>
+    </div>
+
+    <div class="facts" aria-label="Quick facts">
+      <div class="fact"><b>9.91</b><span>CGPA, PGCM in Business Analytics (MITSDE, 2026)</span></div>
+      <div class="fact"><b>4</b><span>case studies with public code, documents and stated limits</span></div>
+      <div class="fact"><b>3</b><span>work experiences: BA internship, CA articleship, sales</span></div>
+      <div class="fact"><b>BRD → UAT</b><span>requirements, process maps, user stories, test design</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap reveal">
+    <div class="eyebrow">About</div>
+    <h2>Commerce background, analytics skills</h2>
+    <p>I completed a B.Com and a one-year CA articleship, where I worked with real accounting data and learned why small errors matter. I then did a PGCM in Business Analytics at MIT School of Distance Education, Pune.</p>
+    <p>My strength is connecting the two sides of a BA role: writing clear requirements (BRD, FRD, user stories, UAT) and using SQL, Python and dashboards to test what the data actually says.</p>
+    <p>I am looking for a Business Analyst role in an IT services or analytics team.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow">Projects</div>
+    <h2>Four case studies</h2>
+    <p class="lede">Each one states the business question, the data, what I found, and what the work cannot prove. Click any screenshot to enlarge it.</p>
+
+    <!-- PROJECT 1 -->
+    <article class="project reveal">
+      <div class="p-head"><span class="p-num">01</span><h3>SaaS Sales, Discount and Profitability Dashboard</h3></div>
+      <div class="badges"><span class="badge">Power BI · SQL · Python</span><span class="badge warn">Fictitious company, public sample data</span></div>
+      <p class="question">Which products and segments make money, and where do discounts destroy profit?</p>
+      <p class="data-line">Data: Kaggle "AWS SaaS Sales" sample, 9,994 order lines, 2020 to 2023.</p>
+      <div class="cols">
+        <div>
+          <h4>What I found</h4>
+          <ul>
+            <li>Overall margin is <b>12.5%</b> (revenue 2,297,201; profit 286,397), but <b>18.7%</b> of order lines lose money.</li>
+            <li>Lines discounted above 20% lost <b>135,376</b> in total. 91.6% to 100% of lines in the highest discount tiers were loss-making, against 14.0% at 11 to 20%.</li>
+            <li>Marketing Suite is the only loss-making product (-3,473).</li>
+            <li>The top 10 customers earn 27% of profit; the bottom 10 all lose money.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What I did</h4>
+          <ul>
+            <li>Audited and cleaned the data in Excel and logged data-quality issues</li>
+            <li>Wrote 10 SQL queries (segments, discount tiers, loss customers)</li>
+            <li>Ran correlation tests and a decision tree in Python</li>
+            <li>Built a 4-page Power BI dashboard with DAX</li>
+            <li>Wrote a BRD, an analysis report and a presentation</li>
+          </ul>
+        </div>
+      </div>
+      <p class="caveat">Discount and profit are negatively correlated (Spearman ρ = -0.54). This is an association, not proof of cause. The discount-cap what-if is a scenario, not a forecast.</p>
+      <ul class="chips"><li>Power BI</li><li>DAX</li><li>SQL</li><li>Python</li><li>Excel Power Query</li><li>BRD</li></ul>
+      <div class="shots">
+        <button data-full="saas-overview.jpg" data-cap="Power BI: executive overview"><img src="saas-overview.jpg" alt="Power BI executive overview page" loading="lazy"><span>Executive overview</span></button>
+        <button data-full="saas-discount.jpg" data-cap="Power BI: discount impact on profit"><img src="saas-discount.jpg" alt="Power BI discount impact page" loading="lazy"><span>Discount impact</span></button>
+        <button data-full="saas-product.jpg" data-cap="Power BI: product drill-down"><img src="saas-product.jpg" alt="Power BI product drill-down page" loading="lazy"><span>Product drill-down</span></button>
+        <button data-full="saas-customers.jpg" data-cap="Power BI: customer profitability"><img src="saas-customers.jpg" alt="Power BI customer profitability page" loading="lazy"><span>Customers</span></button>
+        <button data-full="saas-discount-vs-margin.jpg" data-cap="Python: discount vs margin"><img src="saas-discount-vs-margin.jpg" alt="Charts of discount against margin" loading="lazy"><span>Discount vs margin</span></button>
+      </div>
+      <div class="links"><a class="btn primary" href="https://github.com/suthar-manju/saas-profitability-dashboard" target="_blank" rel="noopener">View on GitHub</a></div>
+    </article>
+
+    <!-- PROJECT 2 -->
+    <article class="project reveal">
+      <div class="p-head"><span class="p-num">02</span><h3>IT Service Desk Incident Analytics</h3></div>
+      <div class="badges"><span class="badge">Python · SQL · Tableau · Excel</span><span class="badge warn">Public ServiceNow event log (UCI)</span></div>
+      <p class="question">Where do incidents get stuck, what does delay cost, and which incidents are likely to run long?</p>
+      <p class="data-line">Data: 141,712 update events for 24,918 incidents; 23,362 resolved incidents used for timing.</p>
+      <div class="cols">
+        <div>
+          <h4>What I found</h4>
+          <ul>
+            <li>A long tail drags the average: median <b>22.1 h</b> to resolve, mean 178.2 h, 90th percentile 381.5 h.</li>
+            <li>Before resolution, incidents spend 34.5% of hours in Active, 30.0% in Awaiting User Info and 26.4% in New. Awaiting Vendor is rare but its median wait is <b>623 h</b> per visit.</li>
+            <li>Incidents with 4 or more reassignments have a median of 239.3 h, against 0.7 h with none.</li>
+            <li>A model using only opening-time data reached <b>ROC-AUC 0.767</b>. Reviewing the riskiest 20% catches 46.9% of long-running incidents.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What I did</h4>
+          <ul>
+            <li>Rebuilt the event log into one row per incident in Python and in SQL (CTEs); both results match</li>
+            <li>Drew the as-is lifecycle map from state transitions (BPMN-style, draw.io)</li>
+            <li>Used Kruskal-Wallis and Mann-Whitney tests with effect sizes</li>
+            <li>Built an Excel cost-of-delay model with Low, Base and High cases</li>
+            <li>Published 3 Tableau dashboards, a BRD, a problem statement and a deck</li>
+          </ul>
+        </div>
+      </div>
+      <p class="caveat">The cost of delay (about ₹359.5 lakh, range ₹94.9 to ₹1,068 lakh) uses illustrative assumptions, not company data. "Long-running" means above 167 h, which is my own threshold. Results are associations, not causes.</p>
+      <ul class="chips"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>SQL (SQLite)</li><li>Tableau Public</li><li>Excel</li><li>draw.io</li></ul>
+      <div class="shots">
+        <button data-full="incident-kpis.jpg" data-cap="Tableau: executive KPIs"><img src="incident-kpis.jpg" alt="Tableau executive KPI dashboard" loading="lazy"><span>Executive KPIs</span></button>
+        <button data-full="incident-process.jpg" data-cap="Tableau: process and bottlenecks"><img src="incident-process.jpg" alt="Tableau process and bottlenecks dashboard" loading="lazy"><span>Process and bottlenecks</span></button>
+        <button data-full="incident-risk-cost.jpg" data-cap="Tableau: delay risk and illustrative cost"><img src="incident-risk-cost.jpg" alt="Tableau delay risk and cost dashboard" loading="lazy"><span>Delay risk and cost</span></button>
+        <button data-full="incident-lifecycle.jpg" data-cap="As-is incident lifecycle map"><img src="incident-lifecycle.jpg" alt="As-is incident lifecycle process map" loading="lazy"><span>As-is lifecycle map</span></button>
+        <button data-full="incident-features.jpg" data-cap="What helps predict long-running incidents"><img src="incident-features.jpg" alt="Feature importance chart" loading="lazy"><span>Model: feature importance</span></button>
+      </div>
+      <div class="links">
+        <a class="btn primary" href="https://github.com/suthar-manju/it-service-desk-incident-analytics" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://public.tableau.com/app/profile/manju.suthar/viz/ITServiceDeskIncidentAnalytics" target="_blank" rel="noopener">Live Tableau dashboard</a>
+      </div>
+    </article>
+
+    <!-- PROJECT 3 -->
+    <article class="project reveal">
+      <div class="p-head"><span class="p-num">03</span><h3>Client Onboarding and Support Portal: Requirements Package</h3></div>
+      <div class="badges"><span class="badge">BRD · FRD · Jira · BPMN · UAT</span><span class="badge warn">Requirements only, no system was built</span><span class="badge warn">Fictional firm, synthetic data</span></div>
+      <p class="question">What must a portal do so a fictional IT services firm can move client onboarding and support requests off email and Excel?</p>
+      <p class="data-line">Northbridge IT Services is fictional. Stakeholder sessions were simulated from public desk research, not real interviews.</p>
+      <div class="cols">
+        <div>
+          <h4>What the package contains</h4>
+          <ul>
+            <li><b>19</b> business requirements prioritised with MoSCoW and <b>23</b> functional requirements</li>
+            <li><b>15</b> user stories with <b>51</b> Given/When/Then acceptance criteria; <b>8</b> KPIs defined</li>
+            <li>As-is and to-be BPMN maps with a gap analysis; <b>6</b> wireframe screens</li>
+            <li>An 8-table SQLite design with ERD, data dictionary and <b>11</b> CTE validation queries</li>
+            <li>An OpenAPI spec with <b>6</b> endpoints, tested on a Postman mock server</li>
+            <li><b>59</b> UAT test cases and a traceability matrix from requirement to test</li>
+          </ul>
+        </div>
+        <div>
+          <h4>How I worked</h4>
+          <ul>
+            <li>Mapped stakeholders and risks, then wrote the BRD and FRD</li>
+            <li>Set up epics, stories and two sample sprints in Jira, with Confluence pages</li>
+            <li>Designed the data model and wrote SQL checks against sample data with planted defects</li>
+            <li>Traced every requirement to stories, screens, endpoints, tables, KPIs and tests</li>
+          </ul>
+        </div>
+      </div>
+      <p class="caveat">The 59 UAT cases are designed from the acceptance criteria; none was executed because no system exists. The Postman mock returns fixed example responses only.</p>
+      <ul class="chips"><li>Jira</li><li>Confluence</li><li>draw.io (BPMN)</li><li>Figma</li><li>SQL</li><li>OpenAPI / Postman</li><li>Excel</li><li>Python</li></ul>
+      <div class="shots">
+        <button data-full="portal-process-tobe.jpg" data-cap="To-be onboarding process (BPMN)"><img src="portal-process-tobe.jpg" alt="To-be onboarding BPMN swimlane" loading="lazy"><span>To-be process map</span></button>
+        <button data-full="portal-wireframe.jpg" data-cap="Wireframe: client dashboard (synthetic data)"><img src="portal-wireframe.jpg" alt="Client dashboard wireframe" loading="lazy"><span>Wireframe: dashboard</span></button>
+        <button data-full="portal-erd.jpg" data-cap="Entity relationship diagram, 8 tables"><img src="portal-erd.jpg" alt="Entity relationship diagram" loading="lazy"><span>ERD, 8 tables</span></button>
+        <button data-full="portal-traceability.jpg" data-cap="Traceability matrix: requirement to test"><img src="portal-traceability.jpg" alt="Traceability matrix spreadsheet" loading="lazy"><span>Traceability matrix</span></button>
+        <button data-full="portal-jira.jpg" data-cap="Jira: epics for the portal"><img src="portal-jira.jpg" alt="Jira epics list" loading="lazy"><span>Jira epics</span></button>
+      </div>
+      <div class="links"><a class="btn primary" href="https://github.com/suthar-manju/client-onboarding-support-portal-requirements" target="_blank" rel="noopener">View on GitHub</a></div>
+    </article>
+
+    <!-- PROJECT 4 -->
+    <article class="project reveal">
+      <div class="p-head"><span class="p-num">04</span><h3>Product Health and Backlog Analytics from the GitHub API</h3></div>
+      <div class="badges"><span class="badge">Python · SQL · Statistics · Plotly</span><span class="badge warn">Independent analysis of public data</span></div>
+      <p class="question">Which of numpy, pandas and scikit-learn keeps a healthier issue and pull request backlog, and what is known when an issue opens that goes with slow closure?</p>
+      <p class="data-line">Data: GitHub REST API pulled on 2026-11-30. 8,981 issues, 18,351 pull requests and 43,996 comments created 2023 to 2025, bots excluded.</p>
+      <div class="cols">
+        <div>
+          <h4>What I found</h4>
+          <ul>
+            <li><b>No repository wins every measure.</b></li>
+            <li>Median first response: numpy <b>4.9 h</b>, pandas 11.4 h, scikit-learn 13.6 h.</li>
+            <li>Closed within 90 days: 67.0%, 55.8% and 68.3%. pandas is slower on the typical issue but has the smallest share still open (11.8%).</li>
+            <li>Median pull request merge time without backports: 0.43, 1.08 and 1.95 days.</li>
+            <li>A logistic regression baseline is weak (AUC 0.639). It helps explain associations; it is not a production predictor.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What I did</h4>
+          <ul>
+            <li>Pulled data with the REST API and built a repeatable ETL into SQLite with a validation log</li>
+            <li>Computed 9 KPI tables with SQL CTEs and window functions</li>
+            <li>Tested differences with Kruskal-Wallis, Mann-Whitney (Bonferroni) and chi-square, with effect sizes</li>
+            <li>Checked the model for leakage with shuffled labels</li>
+            <li>Delivered an Excel scorecard, Plotly dashboard, Word report and PowerPoint review</li>
+          </ul>
+        </div>
+      </div>
+      <p class="caveat">The comparison is observational and cannot show why the projects differ. This work is not affiliated with, endorsed by, or based on work with the numpy, pandas or scikit-learn teams.</p>
+      <ul class="chips"><li>Python</li><li>requests</li><li>pandas</li><li>scikit-learn</li><li>SQLite</li><li>SQL CTEs</li><li>Plotly</li><li>Excel</li></ul>
+      <div class="shots">
+        <button data-full="health-outcomes.jpg" data-cap="Issue and PR outcomes by repository"><img src="health-outcomes.jpg" alt="Bar chart of issue and pull request outcomes by repository" loading="lazy"><span>Outcomes by repository</span></button>
+        <button data-full="health-times.jpg" data-cap="Response, closing and merge times"><img src="health-times.jpg" alt="Box plots of response, closing and merge times" loading="lazy"><span>Time distributions</span></button>
+        <button data-full="health-roc.jpg" data-cap="ROC curve for the slow-closure baseline model"><img src="health-roc.jpg" alt="ROC curve for the baseline model" loading="lazy"><span>Baseline model ROC</span></button>
+      </div>
+      <div class="links"><a class="btn primary" href="https://github.com/suthar-manju/github-product-health-analytics" target="_blank" rel="noopener">View on GitHub</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Experience</div>
+    <h2>Where I have worked</h2>
+    <p class="lede">A BA internship, a year in chartered accountancy, and a sales role.</p>
+    <div class="timeline">
+      <div class="job reveal">
+        <div class="job-top"><h3>Business Analyst Intern</h3><span class="when">Mar 2026 to Apr 2026</span></div>
+        <p class="org">Labmentix</p>
+        <ul>
+          <li><b>Cricbuzz LiveStats:</b> cricket analytics platform with SQL on a normalised database, Python and API integration, a Streamlit dashboard, and an 8-milestone plan.</li>
+          <li><b>FedEx:</b> Power BI dashboard project.</li>
+          <li><b>IPL:</b> match data analysis project.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="job-top"><h3>CA Articleship</h3><span class="when">May 2023 to Apr 2024</span></div>
+        <p class="org">M.V. Kshatriya &amp; Co., Nashik</p>
+        <ul>
+          <li>Entered and checked bank, sales and purchase data.</li>
+          <li>Resolved suspense account entries.</li>
+          <li>Prepared GST mismatch reports and worked on TDS and TCS basics.</li>
+          <li>Worked with profit and loss statements and balance sheets.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="job-top"><h3>Media Coordinator and Sales Executive</h3><span class="when">Dec 2024 to Feb 2025</span></div>
+        <p class="org">Reseal.in, Nashik</p>
+        <ul>
+          <li>Handled client communication and sales.</li>
+          <li>Coordinated social media and campaigns.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow">Skills</div>
+    <h2>What I work with</h2>
+    <p class="lede">Every tool below was used in one of the projects above.</p>
+    <div class="skill-grid">
+      <div class="skill-box reveal"><h3>Business analysis</h3>
+        <ul class="tags"><li>BRD</li><li>FRD</li><li>User stories</li><li>Acceptance criteria</li><li>UAT design</li><li>MoSCoW</li><li>Traceability</li><li>BPMN</li><li>Jira</li><li>Confluence</li></ul></div>
+      <div class="skill-box reveal"><h3>Data and analytics</h3>
+        <ul class="tags"><li>SQL</li><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Excel</li><li>Power BI</li><li>DAX</li><li>Tableau</li><li>Statistics</li></ul></div>
+      <div class="skill-box reveal"><h3>How I work</h3>
+        <ul class="tags"><li>Communication</li><li>Collaboration</li><li>Analytical thinking</li><li>Problem solving</li><li>Root cause analysis</li><li>Data-driven decisions</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="eyebrow">Education and certificates</div>
+    <h2>Education</h2>
+        <div class="edu">
+      <div class="edu-row reveal"><span class="yr">2026</span><div><b>PGCM, Business Analytics</b><small>MIT School of Distance Education (MITSDE), Pune</small></div><span class="score">9.91 CGPA</span></div>
+      <div class="edu-row reveal"><span class="yr">2025</span><div><b>B.Com</b><small>BYK College of Commerce, Nashik, Maharashtra</small></div><span class="score">8.02 CGPA</span></div>
+      <div class="edu-row reveal"><span class="yr">2022</span><div><b>12th, Commerce</b><small>BYK College of Commerce, Nashik, Maharashtra</small></div><span class="score">70%</span></div>
+      <div class="edu-row reveal"><span class="yr">2020</span><div><b>10th (SSC)</b><small>Nirmala Convent High School, Nashik, Maharashtra</small></div><span class="score">83%</span></div>
+    </div>
+
+    <h2 style="margin-top:56px">Certificates</h2>
+        <ul class="certs">
+      <li class="reveal"><b>Business Analytics and Business Intelligence Certification</b><small>KPMG-trained, issued through MIT SDE, 2026</small></li>
+      <li class="reveal"><b>Google Analytics Certification</b><small>Issued May 2026</small></li>
+      <li class="reveal"><b>Data Analytics from Basic to Advance</b><small>Udemy course</small></li>
+      <li class="reveal"><b>Tata GenAI Data Analytics</b><small>Job simulation</small></li>
+      <li class="reveal"><b>Deloitte Data Analytics</b><small>Job simulation</small></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <h2>Let's talk</h2>
+      <p>I am looking for a Business Analyst role. The fastest way to reach me is email or LinkedIn.</p>
+      <div class="btns" style="justify-content:center;margin:0 0 20px">
+        <a class="btn primary" href="mailto:manjusuthar8767@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/manju-suthar" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/suthar-manju" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div style="color:#c9d1db;font-size:.93rem">+91 87882 83068 · manjusuthar8767@gmail.com · Nashik, Maharashtra</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Manju Suthar. All project data is public, sample or synthetic; see each GitHub repository for sources and limits.</div></footer>
+
+<dialog id="lb" aria-label="Enlarged screenshot">
+  <img id="lb-img" alt="">
+  <div class="bar"><span id="lb-cap"></span><button id="lb-close" type="button">Close</button></div>
+</dialog>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
+
+  var btn=document.querySelector('.menu-btn'), menu=document.getElementById('menu');
+  btn.addEventListener('click',function(){
+    var open=menu.classList.toggle('open'); btn.setAttribute('aria-expanded',open);
+  });
+  menu.addEventListener('click',function(e){ if(e.target.tagName==='A'){ menu.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }});
+
+  var lb=document.getElementById('lb'), img=document.getElementById('lb-img'), cap=document.getElementById('lb-cap');
+  document.querySelectorAll('.shots button').forEach(function(b){
+    b.addEventListener('click',function(){
+      img.src=b.dataset.full; img.alt=b.dataset.cap; cap.textContent=b.dataset.cap;
+      if(lb.showModal){ lb.showModal(); } else { window.open(b.dataset.full,'_blank'); }
+    });
+  });
+  document.getElementById('lb-close').addEventListener('click',function(){ lb.close(); });
+  lb.addEventListener('click',function(e){ if(e.target===lb) lb.close(); });
+
+  var items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }}); },{threshold:.08});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(function(el){ el.classList.add('in'); }); }
+})();
+</script>
+</body>
+</html>
